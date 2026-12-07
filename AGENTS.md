@@ -1,5 +1,8 @@
 # Portfolio maintenance instructions
 
+## Required context before any task
+Read `docs/CAREER_CONTEXT.md` and `docs/PORTFOLIO_CONTEXT.md` before editing, reviewing, or advising on this project. They record Jane's hiring goal, professional background, prior comments, approved decisions, and evidence boundaries. They are internal documents, never publish them in `public/`. Apply the owner's newest explicit instruction when it supersedes older history, and update the documentation when lasting decisions change. If a fact is missing, verify it rather than inventing it. Do not assume access to this chat or any other agent's memory.
+
 ## Approved baseline
 - V50 is the approved design and content baseline: six Design cases and three AI Automation cases. Web/Product Design and AI Automation have equal importance.
 - Preserve the visual identity, layout, typography, navigation, Skills, contact information and every unrelated case. Edit only what the owner explicitly requests. Never redesign or rewrite unrelated sections.
