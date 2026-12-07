@@ -1,0 +1,86 @@
+{
+  "id": "mcp",
+  "title": "AI-powered design workflow automation",
+  "sub": "Claude Skills · MCP integration · Design-system-driven production",
+  "role": "Workflow design, AI configuration & Figma integration",
+  "body": "Built a reusable AI-powered design production workflow for templated B2B website assets serving managed service providers (MSPs) across the United States and Canada. Integrated Claude with Figma through MCP and converted a comprehensive design prompt into custom Claude Skills that apply existing brand guidelines, design-system templates and developer handoff requirements. A short natural-language request produces an editable Figma design within minutes, with assets prepared for subsequent WordPress development.",
+  "stack": [
+    "Claude",
+    "Custom Claude Skills",
+    "Figma",
+    "Model Context Protocol (MCP)"
+  ],
+  "scope": "Templated B2B website design & developer handoff",
+  "status": "Commercial workflow with editable Figma output",
+  "challenge": "Recurring website design tasks for MSP clients required designers to locate brand guidelines, select layouts, apply spacing rules and prepare development assets. The objective was to consolidate these repeatable operations into a single reusable AI workflow.",
+  "before": "Retrieve client branding, apply existing templates and spacing rules, design the page and prepare assets for development as separate tasks.",
+  "after": "Submit a short request to Claude. The configured Skill applies established design rules and templates, generates editable Figma output within minutes and prepares the assets needed for WordPress implementation.",
+  "steps": [
+    [
+      "01",
+      "Task input",
+      "A short natural-language request defines the client website asset or page."
+    ],
+    [
+      "02",
+      "Claude Skills",
+      "Reusable instructions specify branding sources, padding, spacing, template reuse and downstream asset preparation."
+    ],
+    [
+      "03",
+      "Figma integration",
+      "Claude works with existing design-system templates in the connected Figma environment through MCP."
+    ],
+    [
+      "04",
+      "Design & handoff",
+      "Editable Figma output is produced within minutes; assets are prepared for subsequent WordPress development."
+    ]
+  ],
+  "contribution": [
+    [
+      "Integration setup",
+      "Connected Claude and Figma using Model Context Protocol (MCP) to support AI-assisted design production."
+    ],
+    [
+      "Prompt & context engineering",
+      "Authored a comprehensive prompt and converted it into reusable Claude Skills specifying branding sources, design standards and execution steps."
+    ],
+    [
+      "Template-based design generation",
+      "Defined how existing design-system templates, padding, spacing and visual rules should be applied to recurring client website tasks."
+    ],
+    [
+      "Developer handoff automation",
+      "Included asset preparation and export instructions in the Skill to support the subsequent WordPress implementation process."
+    ]
+  ],
+  "exampleTitle": "One request, reusable instructions",
+  "inputLabel": "Illustrative user request",
+  "inputText": "Create a managed IT services landing page using the client’s existing design system and prepare the design for developer handoff.",
+  "outputLabel": "Expected workflow output",
+  "outputItems": [
+    "Editable Figma design based on existing templates",
+    "Client branding and defined spacing rules applied",
+    "Design assets prepared for WordPress developer handoff"
+  ],
+  "impact": "The workflow consolidates repeated design production tasks into a single reusable AI process. Designs for templated assets can be generated within minutes, while preserving established design standards and supporting developer handoff.",
+  "validation": "Editable Figma output and asset preparation are reported from the implemented workflow. Exact timing benchmarks, coverage across all page types and proprietary Skill instructions are not reproduced here. WordPress development is a downstream step, not claimed as automated by Claude.",
+  "note": "Functional reconstruction of the implemented workflow; the sample request is illustrative and proprietary instructions are not reproduced.",
+  "cat": "automation",
+  "cover": "assets/bf868fe4ee6a703b318632b8.svg",
+  "assets": [],
+  "points": [
+    "Connected Claude and Figma using Model Context Protocol (MCP) to support AI-assisted design production.",
+    "Authored a comprehensive prompt and converted it into reusable Claude Skills specifying branding sources, design standards and execution steps.",
+    "Defined how existing design-system templates, padding, spacing and visual rules should be applied to recurring client website tasks.",
+    "Included asset preparation and export instructions in the Skill to support the subsequent WordPress implementation process."
+  ],
+  "flow": [
+    "Task input",
+    "Claude Skills",
+    "Figma integration",
+    "Design & handoff"
+  ],
+  "palette": []
+}

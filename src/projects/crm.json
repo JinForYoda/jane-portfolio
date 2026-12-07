@@ -1,0 +1,98 @@
+{
+  "id": "crm",
+  "title": "AI-powered call classification & CRM lead automation",
+  "sub": "Zapier · Nexus CRM · AI call analysis · Microsoft Excel",
+  "role": "Integration architecture, technical setup & verification",
+  "body": "Built the Zapier–Nexus CRM integration from scratch to support AI-powered call classification and automated sales lead tracking for a B2B marketing agency serving MSPs across the United States and Canada. The workflow connects call records and Microsoft Excel with AI-assisted analysis, distinguishes genuine sales opportunities from other calls, and automatically registers qualified sales leads in Nexus CRM using tags so the team can track when a real sales inquiry occurred.",
+  "stack": [
+    "Zapier",
+    "Nexus CRM",
+    "Microsoft Excel",
+    "AI call classification",
+    "Lead tagging"
+  ],
+  "scope": "Call analytics, lead qualification & CRM integration",
+  "status": "Commercial workflow; redacted call-log evidence",
+  "challenge": "Call volume alone does not measure customer acquisition: inbound calls may be genuine sales inquiries, existing customers, unanswered calls or competitors. The business needed to classify call outcomes and record real sales leads in CRM without treating every call as a commercial opportunity.",
+  "before": "Call records require review to distinguish real sales inquiries from existing customers, missed calls and other non-sales calls.",
+  "after": "AI-assisted call analysis classifies call records. Qualified sales inquiries are tagged and registered in Nexus CRM, enabling the team to track when the lead occurred.",
+  "steps": [
+    [
+      "01",
+      "Call records & Excel",
+      "Call records and recording references are maintained in an Excel-linked workflow."
+    ],
+    [
+      "02",
+      "AI call classification",
+      "AI-assisted analysis distinguishes genuine sales inquiries from non-sales outcomes, including existing customers, unanswered calls and competitors."
+    ],
+    [
+      "03",
+      "Zapier integration",
+      "The connected workflow transfers relevant lead information and qualification tags to Nexus CRM."
+    ],
+    [
+      "04",
+      "CRM lead tracking",
+      "Real sales leads are registered with tags and the associated call timing, making commercial inquiries visible to the team."
+    ]
+  ],
+  "contribution": [
+    [
+      "Integration architecture",
+      "Built the Zapier–Nexus CRM connection from scratch to support call-based sales lead tracking."
+    ],
+    [
+      "Technical setup",
+      "Configured and connected the systems for the lead-tracking process, including the Excel-linked call workflow."
+    ],
+    [
+      "Technical verification",
+      "Performed technical checks on the integration and its connection behavior."
+    ],
+    [
+      "Qualification workflow",
+      "Supported the AI-assisted classification and tag-based CRM tracking process for genuine sales inquiries."
+    ]
+  ],
+  "exampleTitle": "Call classification & CRM routing",
+  "inputLabel": "Call record inputs",
+  "inputText": "Call records include recording references, call timing and call-related data. The workflow uses AI-assisted analysis to classify the inquiry.",
+  "outputLabel": "Qualification outcomes",
+  "outputItems": [
+    "real_sales_lead — qualified commercial inquiry",
+    "existing_customer — current client",
+    "not_sales_lead — non-commercial inquiry",
+    "Additional reported categories: no answer and competitor",
+    "Qualified leads: tagged and registered in Nexus CRM"
+  ],
+  "impact": "The workflow supports accurate separation of real sales inquiries from other call activity, clearer lead-generation reporting and visibility into the timing of qualified commercial opportunities.",
+  "validation": "The original redacted Excel call-log excerpt shows existing_customer, not_sales_lead and real_sales_lead classification labels. It supports the classification output; the CRM transfer and personal integration ownership are described from the reported implementation. Exact model, audio/transcript access mechanism, triggers, field mapping and classification accuracy are not documented.",
+  "note": "Functional architecture based on the implemented business workflow, not an exact Zapier node sequence. AI analysis and CRM tagging are reported implementation details; the underlying model and connection method are not specified.",
+  "cat": "automation",
+  "cover": "assets/b566de655e48ad781f65beb0.svg",
+  "assets": [
+    {
+      "name": "Call tracking sheet — desktop excerpt",
+      "src": "assets/dacab6dbadbe66c6e0c919af.png"
+    },
+    {
+      "name": "Nexus CRM — tags & lead details (redacted)",
+      "src": "assets/477020a6e728c0f79eb5e9bb.png"
+    }
+  ],
+  "points": [
+    "Built the Zapier–Nexus CRM connection from scratch to support call-based sales lead tracking.",
+    "Configured and connected the systems for the lead-tracking process, including the Excel-linked call workflow.",
+    "Performed technical checks on the integration and its connection behavior.",
+    "Supported the AI-assisted classification and tag-based CRM tracking process for genuine sales inquiries."
+  ],
+  "flow": [
+    "Call records & Excel",
+    "AI call classification",
+    "Zapier integration",
+    "CRM lead tracking"
+  ],
+  "palette": []
+}

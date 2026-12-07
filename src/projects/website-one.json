@@ -1,0 +1,48 @@
+{
+  "id": "website-one",
+  "cat": "design",
+  "title": "B2B IT services website",
+  "sub": "100+ page B2B redesign · Local SEO · Conversion-focused UX (CRO)",
+  "role": "Independent web & UI/UX designer",
+  "body": "Owned the end-to-end design of a 100+ page B2B website, aligning comprehensive service coverage, geographic targeting and lead generation with the Content and SEO teams.",
+  "points": [
+    "Created the complete visual identity from scratch, including color palette, typography, imagery direction and interface styling.",
+    "Designed the homepage, all service pages, local core pages, Contact Us, corporate and editorial pages.",
+    "Designed all calls to action, lead capture forms, reusable components and social proof sections."
+  ],
+  "assets": [
+    {
+      "name": "Homepage",
+      "src": "assets/20e5aa57b06bcff0628cd616.jpg"
+    },
+    {
+      "name": "Service & local page template",
+      "src": "assets/16dcfd9373793e358a7c6556.jpg"
+    },
+    {
+      "name": "About us",
+      "src": "assets/c245a8bf7710dfbf8d8b944f.webp"
+    },
+    {
+      "name": "Contact us",
+      "src": "assets/753d22826f1740752960f881.webp"
+    },
+    {
+      "name": "Resources",
+      "src": "assets/b0b9ab17e077a77aeed616a5.webp"
+    },
+    {
+      "name": "Blog article",
+      "src": "assets/e55f5d1b07349fe2d07c2350.webp"
+    }
+  ],
+  "palette": [
+    "#15578F",
+    "#E49A21",
+    "#F2F7FA",
+    "#FFFFFF",
+    "#060617"
+  ],
+  "note": "",
+  "flow": []
+}

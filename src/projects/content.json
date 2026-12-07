@@ -1,0 +1,92 @@
+{
+  "id": "content",
+  "title": "End-to-end AI-powered landing page automation",
+  "sub": "Testimonial-to-page generation · Claude · Zapier · WordPress",
+  "role": "Template architecture, AI workflow design & developer collaboration",
+  "body": "Contributed to an AI-powered landing page production workflow that converts customer testimonials into complete case study pages for B2B technology businesses. Claude generates structured content and applies one of three reusable page-design templates in a unified production environment, producing a complete landing page for the WordPress publishing workflow and strengthening customer social proof.",
+  "stack": [
+    "Claude",
+    "Zapier",
+    "WordPress",
+    "Reusable page templates"
+  ],
+  "scope": "Testimonial-to-page generation & social proof",
+  "status": "Collaborative commercial workflow",
+  "challenge": "Customer case studies support social proof and buyer confidence, but preparing the narrative, creating the page design and coordinating production separately is time-consuming. The objective was to produce a complete page rapidly from a single testimonial using an established template.",
+  "before": "Prepare the narrative, design the page and coordinate the website production process as separate tasks.",
+  "after": "Provide a customer testimonial. Claude combines content generation and predefined page design in one workflow, producing a complete page for publication.",
+  "steps": [
+    [
+      "01",
+      "Testimonial",
+      "Use customer feedback as the source material for a case study."
+    ],
+    [
+      "02",
+      "AI content generation",
+      "Claude transforms the testimonial into structured page content using the defined instructions."
+    ],
+    [
+      "03",
+      "Template application",
+      "The workflow combines the generated content with one of three reusable case study layouts."
+    ],
+    [
+      "04",
+      "Page output",
+      "A complete landing page is produced within a Zapier-supported workflow for WordPress publishing."
+    ]
+  ],
+  "contribution": [
+    [
+      "Reusable template architecture",
+      "Designed three reusable case study page templates, defining the visual structure and layout patterns for repeatable production."
+    ],
+    [
+      "AI-assisted page generation",
+      "Contributed Claude-assisted content and design instructions that bring content generation and predefined page layouts into a single production workflow."
+    ],
+    [
+      "Workflow integration",
+      "Collaborated with developers on connecting Zapier-based content automation with page generation for WordPress."
+    ],
+    [
+      "Cross-functional implementation",
+      "Aligned the reusable design templates with the needs of the content and development teams, supporting consistent output across customer stories."
+    ]
+  ],
+  "exampleTitle": "From a real testimonial to a published landing page",
+  "inputLabel": "Original customer testimonial",
+  "inputText": "I've had the pleasure of working with this company and I can confidently say they are professional, knowledgeable, and operate with the highest level of integrity. Their team is responsive, detail-oriented, and genuinely committed to helping their clients succeed. Whether it’s their guidance, customer service, or overall business support, they go above and beyond. I highly recommend them to anyone looking for reliable and trustworthy business solutions.",
+  "outputLabel": "Published case study output",
+  "outputItems": [
+    "Executive summary and original testimonial",
+    "Challenges, approach, solutions and results",
+    "Complete landing page using the established editorial design",
+    "Customer social proof for a B2B technology website"
+  ],
+  "impact": "The workflow combines content and design production in one place, reducing repetitive work and supporting faster, consistent publication of customer success stories for B2B marketing and social proof.",
+  "validation": "The source testimonial corresponds to a real published case study. The desktop preview below is an anonymized reconstruction of that published page, not an original browser capture or an execution log. Exact Zapier triggers, WordPress publication mechanism and measured time savings are not documented.",
+  "note": "Functional architecture, not a reconstruction of actual Zapier steps. The input testimonial is real; client branding and identifying details are withheld in the output preview.",
+  "cat": "automation",
+  "cover": "assets/1d25fbd330cee51c19ae594b.svg",
+  "assets": [
+    {
+      "name": "Published case study — anonymized desktop reconstruction",
+      "src": "assets/82e32f5dbd05bdec5b938afa.png"
+    }
+  ],
+  "points": [
+    "Designed three reusable case study page templates, defining the visual structure and layout patterns for repeatable production.",
+    "Contributed Claude-assisted content and design instructions that bring content generation and predefined page layouts into a single production workflow.",
+    "Collaborated with developers on connecting Zapier-based content automation with page generation for WordPress.",
+    "Aligned the reusable design templates with the needs of the content and development teams, supporting consistent output across customer stories."
+  ],
+  "flow": [
+    "Testimonial",
+    "AI content generation",
+    "Template application",
+    "Page output"
+  ],
+  "palette": []
+}

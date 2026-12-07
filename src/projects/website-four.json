@@ -1,0 +1,47 @@
+{
+  "id": "website-four",
+  "cat": "design",
+  "title": "Dark technology website",
+  "sub": "100+ page website · Art direction · Digital brand experience",
+  "role": "Independent Web & UI/UX Designer · Full design ownership",
+  "body": "Designed and prototyped a 100+ page B2B technology website, developing a distinctive dark visual identity that communicates technical expertise while supporting clear service discovery and lead generation.",
+  "points": [
+    "Designed homepage, service, company and contact layouts with a consistent content hierarchy.",
+    "Established a dark interface language with luminous gradients, high-contrast typography and blue primary actions.",
+    "Designed pricing CTAs, inquiry forms, social proof sections and service cards to support decision-making.",
+    "Reusable sections provide a foundation for extending service content while retaining a consistent visual identity."
+  ],
+  "assets": [
+    {
+      "name": "Homepage",
+      "src": "assets/ff1a1b8bfe200c6c3f604b21.webp"
+    },
+    {
+      "name": "Service page",
+      "src": "assets/71bd06beea640745dcdedf08.webp"
+    },
+    {
+      "name": "About us",
+      "src": "assets/9c8039fda0111318c247b4b5.webp"
+    },
+    {
+      "name": "Contact us",
+      "src": "assets/975e013e9651b9abcab7200d.webp"
+    }
+  ],
+  "palette": [
+    "#101010",
+    "#10152E",
+    "#193BDF",
+    "#482078",
+    "#FFFFFF"
+  ],
+  "note": "",
+  "flow": [],
+  "caseTemplate": true,
+  "visual": "Developed the visual identity from scratch using dark surfaces, high-contrast typography, blue and violet accents and controlled gradients. Established a distinct digital brand experience while using contrast to separate technical service information, supporting evidence and primary actions.",
+  "architecture": "Designed the complete 100+ page website, including homepage, service and location pages, company information, contact and editorial layouts. Structured technical offerings into focused content sections to communicate service value and coverage.",
+  "cro": "Balanced expressive art direction with functional UX: designed pricing and consultation CTAs, inquiry forms, service cards and testimonial sections to give prospective buyers clear next steps.",
+  "scale": "Translated the visual direction into repeatable layouts, cards and content sections so new service pages can retain the same recognizable brand identity.",
+  "impact": "The design differentiates the company’s digital presence through a coherent technology-focused identity. Structured service presentations and contextual consultation pathways are intended to communicate expertise and support buyer evaluation."
+}

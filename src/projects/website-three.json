@@ -1,0 +1,63 @@
+{
+  "id": "website-three",
+  "cat": "design",
+  "title": "Modular IT services website",
+  "sub": "100+ page website · Component-based design · Reusable page templates",
+  "role": "Independent Web & UI/UX Designer · Full design ownership",
+  "body": "Designed and prototyped a 100+ page B2B technology website around a modular page architecture that accommodates a broad service portfolio and future content expansion.",
+  "points": [
+    "Designed the website layouts across service discovery, individual service detail, corporate information, contact and editorial content.",
+    "Developed a consistent interface using rounded containers, a restrained blue accent, dark gradient sections and clear visual hierarchy.",
+    "Created quote forms, pricing CTAs and testimonial layouts that support the path from service discovery to inquiry.",
+    "Eight page types provide a reusable foundation for expanding the service catalog and publishing resources without introducing a new layout for every page."
+  ],
+  "assets": [
+    {
+      "name": "Homepage",
+      "src": "assets/9acd27910a4a5cc106c6cc7c.webp"
+    },
+    {
+      "name": "Service overview",
+      "src": "assets/51e8c6a6260708dd26684d4e.webp"
+    },
+    {
+      "name": "Individual service page",
+      "src": "assets/6ad34f226d7966e954ab6659.webp"
+    },
+    {
+      "name": "About us",
+      "src": "assets/1147a3687cd008dec0894818.webp"
+    },
+    {
+      "name": "Contact us",
+      "src": "assets/eac03247436bf79b5ebb88d5.webp"
+    },
+    {
+      "name": "Resources",
+      "src": "assets/1a119f299f84af581004912e.webp"
+    },
+    {
+      "name": "Blog article",
+      "src": "assets/b47fe596c814c9158f67bd78.webp"
+    },
+    {
+      "name": "Team profile",
+      "src": "assets/1072db4f6e68f3220e296676.webp"
+    }
+  ],
+  "palette": [
+    "#15131D",
+    "#123CF0",
+    "#F2F2F2",
+    "#FFFFFF",
+    "#44206B"
+  ],
+  "note": "",
+  "flow": [],
+  "caseTemplate": true,
+  "visual": "Developed the visual identity from scratch using a restrained blue accent, rounded containers, neutral surfaces and dark gradient sections. The contrast between content and action areas creates a recognizable hierarchy across page types.",
+  "architecture": "Designed the homepage, service categories, individual service pages, location pages, company information, contact and editorial layouts. Defined information architecture and reusable content modules that accommodate different service descriptions and content lengths.",
+  "cro": "Designed quote forms, pricing CTAs and testimonial modules around the transition from service discovery to enquiry, keeping conversion actions visible within relevant content sections.",
+  "scale": "Established scalable design architecture through eight reusable page types, modular UI sections and component-based design. Service and location content can use the same layout framework rather than requiring a bespoke design for each page.",
+  "impact": "The reusable page architecture is designed to support content scalability across service, location and resource pages. It provides content, SEO and development teams with a consistent layout framework for future expansion; post-launch efficiency has not been measured."
+}

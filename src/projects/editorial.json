@@ -1,0 +1,29 @@
+{
+  "id": "editorial",
+  "cat": "design",
+  "title": "Case study landing pages",
+  "sub": "Editorial UX · Content architecture · Reusable publishing template",
+  "role": "Web & UI/UX Designer · Editorial template design",
+  "body": "Designed a reusable long-form B2B case study template that accommodates complex customer stories while supporting both rapid scanning and detailed reading.",
+  "points": [
+    "Defined the narrative sequence from client context and executive summary through challenges, service approach, solutions and outcomes.",
+    "Used numbered sections, typographic hierarchy and contrasting content modules to distinguish key takeaways from supporting detail.",
+    "Designed a client-context sidebar, service tags and prominent testimonial modules to establish relevance and credibility early in the reading journey.",
+    "Placed contextual calls to action and a closing consultation section after relevant evidence, connecting evaluation with the next step.",
+    "Collaborated with developers on a reusable editorial page structure, defining repeatable narrative and proof modules that accommodate variable content lengths and different customer stories."
+  ],
+  "assets": [
+    {
+      "name": "Editorial template — hero & summary",
+      "src": "assets/e3237b0a05cfec085ef43ab0.webp"
+    },
+    {
+      "name": "Editorial template — content sections",
+      "src": "assets/ce91dcb9bffc54e51cf8a062.webp"
+    }
+  ],
+  "palette": [],
+  "note": "Original template excerpts are shown. The separate published landing page is not reproduced here.",
+  "flow": [],
+  "cover": "assets/04b75b361cfe4b66099188c5.webp"
+}

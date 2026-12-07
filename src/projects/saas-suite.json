@@ -1,0 +1,676 @@
+{
+  "id": "saas-suite",
+  "cat": "design",
+  "title": "SaaS Learning & Business Platform",
+  "sub": "SaaS product design · E-commerce UX · CRM interfaces · Responsive prototyping",
+  "role": "Product & UI/UX Designer",
+  "body": "Designed existing module redesigns and new product features for a multifunctional SaaS platform, covering booking management, CRM helpdesk, marketplace commerce and website creation. Owned UX architecture, complex user flows, interaction design, high-fidelity Figma prototypes, responsive interfaces and reusable UI components.",
+  "assets": [],
+  "flow": [],
+  "palette": [],
+  "cover": "assets/bec0786ee9f2cb766dfc4fb3.webp",
+  "sections": [
+    {
+      "title": "Calendar & booking management",
+      "kind": "Existing module redesign",
+      "desc": "Redesigned the booking workspace around booking discovery, filtering and management. Adapted table-based desktop interactions to compact mobile lists and drawers, with dedicated detail, rescheduling and confirmation states.",
+      "pairs": [
+        {
+          "name": "Booking overview",
+          "screens": [
+            {
+              "src": "assets/4f22c86894d4881cb13a3a21.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/de987ec0676602d544eb2f91.png",
+              "w": 750,
+              "h": 2516,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Filters",
+          "screens": [
+            {
+              "src": "assets/0a5d211c131953885c013fce.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/3d1d477717cc99aef45939c8.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Filtered results",
+          "screens": [
+            {
+              "src": "assets/4bbe34ceeb376eb340e3c6bd.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/7bd081d56314110fb35b071c.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Date range",
+          "screens": [
+            {
+              "src": "assets/a47b770c2255544bc834ef1b.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/639fd45593e820968f434eed.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Individual booking",
+          "screens": [
+            {
+              "src": "assets/d5abcd3e5da5c594a6b88645.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/a8b361ed927a0aec70df3e79.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Group booking",
+          "screens": [
+            {
+              "src": "assets/e6b49a1095c06cfeb4385077.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/7cc01b745125c01bc7494dc6.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Reschedule",
+          "screens": [
+            {
+              "src": "assets/1ee01108bf56be06e1b6c08f.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/90bdba68907cc56fd6a99c7a.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Delete confirmation",
+          "screens": [
+            {
+              "src": "assets/f0b6cc74647af21e639e1b74.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/ca3ac2a9b35b2c0ab157db5c.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Empty state",
+          "screens": [
+            {
+              "src": "assets/3cc2f293f562dee3a936fc8c.png",
+              "w": 2880,
+              "h": 1800,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/bbc9314a6ccc873e28301bf3.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Mobile"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "Responsive tablet layouts",
+          "items": [
+            {
+              "src": "assets/fe4c1cf2b35fc62b52a8b319.png",
+              "w": 1488,
+              "h": 2120,
+              "name": "Bookings — list · Tablet"
+            },
+            {
+              "src": "assets/3403c2f6a56a232b6d111b74.png",
+              "w": 1488,
+              "h": 2120,
+              "name": "Bookings — filter open · Tablet"
+            },
+            {
+              "src": "assets/c80cef6128934905e3809875.png",
+              "w": 1488,
+              "h": 2120,
+              "name": "Bookings — booking details (individual) · Tablet"
+            },
+            {
+              "src": "assets/23676992ef719f9e1f816d3b.png",
+              "w": 1488,
+              "h": 2120,
+              "name": "Bookings — reschedule modal · Tablet"
+            },
+            {
+              "src": "assets/4081890ec13701afba45fd84.png",
+              "w": 1488,
+              "h": 2120,
+              "name": "Bookings — empty state · Tablet"
+            }
+          ]
+        },
+        {
+          "title": "Reassign host · mobile flow",
+          "flow": true,
+          "items": [
+            {
+              "src": "assets/3552c35df0ed6627d153c4a6.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Select host"
+            },
+            {
+              "src": "assets/7fb85429df092ca701e19763.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Select date"
+            },
+            {
+              "src": "assets/7e95c42d9f7299af7a8ece7e.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Date selected"
+            },
+            {
+              "src": "assets/9ae22b13ba5f7cd22ef95f19.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Choose time"
+            },
+            {
+              "src": "assets/d13c1f17d4aefe2836dfeef0.png",
+              "w": 750,
+              "h": 1624,
+              "name": "Confirm"
+            }
+          ]
+        },
+        {
+          "title": "Booking dialogs & date controls",
+          "items": [
+            {
+              "src": "assets/1506a9d8346282862011b0ec.png",
+              "w": 904,
+              "h": 704,
+              "name": "Desktop"
+            },
+            {
+              "src": "assets/810e2f84dea5818713f8766d.png",
+              "w": 1400,
+              "h": 1474,
+              "name": "Booking details modal (DS Modal)"
+            },
+            {
+              "src": "assets/aa167baf1bb80169cf7d79c1.png",
+              "w": 1400,
+              "h": 1600,
+              "name": "Booking details modal (DS Modal)-1"
+            },
+            {
+              "src": "assets/edbf1845cd6425e736e8aa05.png",
+              "w": 1400,
+              "h": 1396,
+              "name": "Booking details modal (DS Modal)-2"
+            },
+            {
+              "src": "assets/028530acf6bbb21718c99203.png",
+              "w": 1400,
+              "h": 1396,
+              "name": "Booking details modal (DS Modal)-3"
+            },
+            {
+              "src": "assets/d9804741da55552fb41b609e.png",
+              "w": 766,
+              "h": 752,
+              "name": "Booking card"
+            },
+            {
+              "src": "assets/faa22f937435eb22e54fe4ae.png",
+              "w": 1400,
+              "h": 520,
+              "name": "Modal"
+            },
+            {
+              "src": "assets/497436a2879149c7ecda40dd.png",
+              "w": 1400,
+              "h": 704,
+              "name": "Modal-1"
+            },
+            {
+              "src": "assets/3bce8aec0493bd4fb541bff4.png",
+              "w": 1400,
+              "h": 704,
+              "name": "Modal-2"
+            },
+            {
+              "src": "assets/967f1864ff7d158c7d790758.png",
+              "w": 1000,
+              "h": 524,
+              "name": "Action modal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Helpdesk inbox",
+      "kind": "Existing module redesign",
+      "desc": "Redesigned the CRM helpdesk mailbox around ticket ownership, status and conversation management. Defined mailbox views, message composition, assignment, tagging, attachment handling and feedback states.",
+      "pairs": [],
+      "groups": [
+        {
+          "title": "Mailbox views",
+          "items": [
+            {
+              "src": "assets/448b56c4c14d13ba405623d5.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Unassigned"
+            },
+            {
+              "src": "assets/aa952f5b11f3ef53539c48d4.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Mine"
+            },
+            {
+              "src": "assets/ee36b79026935e695ff662af.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Assigned"
+            },
+            {
+              "src": "assets/441cf3f246bfda50525437c9.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Closed"
+            },
+            {
+              "src": "assets/960876f64a0091f48e0e5e33.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Drafts"
+            },
+            {
+              "src": "assets/74b80b917ee0b4321b694db3.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Spam"
+            },
+            {
+              "src": "assets/18aebf50e49d442d13e72885.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Deleted"
+            }
+          ]
+        },
+        {
+          "title": "New conversation & message composition",
+          "items": [
+            {
+              "src": "assets/74294871b677a752bb6352e6.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "New email"
+            },
+            {
+              "src": "assets/ad8473d2bc95ca50ee81d5ad.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "Email fields"
+            },
+            {
+              "src": "assets/8a057cb164a31f83d1b2fd27.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "Saved reply"
+            },
+            {
+              "src": "assets/619555a052e94a84658ff4a1.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "No results"
+            },
+            {
+              "src": "assets/7bfc6194765e38d2d6b1b2a1.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "Attachment upload"
+            },
+            {
+              "src": "assets/ca7d5d4f7c150d5051b133b6.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "Assignment confirmation"
+            },
+            {
+              "src": "assets/d8fdb19d8ef9fc2779151719.png",
+              "w": 2880,
+              "h": 2000,
+              "name": "Tag confirmation"
+            }
+          ]
+        },
+        {
+          "title": "Feedback & exceptional states",
+          "items": [
+            {
+              "src": "assets/ddcb4520e28b47bfdfd5a5e1.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Deletion feedback"
+            },
+            {
+              "src": "assets/32e1a53092403f381e23a271.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Status feedback"
+            },
+            {
+              "src": "assets/6182fd5b5eff951d631b73a7.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Closed mailbox empty"
+            },
+            {
+              "src": "assets/1cd4a5dcb099b6f77adab8e7.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Unassigned empty"
+            },
+            {
+              "src": "assets/247b6f693c1b56955b3581de.png",
+              "w": 2880,
+              "h": 1776,
+              "name": "Error state"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Marketplace",
+      "kind": "New product / feature design",
+      "desc": "Designed a new commerce feature from the ground up for platform customers. Defined the UX architecture for store management, product-type selection, product configuration, preview, checkout settings and store appearance. Created high-fidelity desktop and mobile prototypes to support a consistent product creation journey and give customers additional ways to sell their offerings.",
+      "pairs": [
+        {
+          "name": "Store homepage",
+          "screens": [
+            {
+              "src": "assets/b549d00d4bf48cd4a7ca750d.png",
+              "w": 3200,
+              "h": 2480,
+              "name": "Store - Homepage"
+            },
+            {
+              "src": "assets/0b641d69fd045c21b62d5319.png",
+              "w": 780,
+              "h": 2428,
+              "name": "Store - Homepage - Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Product type & product setup",
+          "screens": [
+            {
+              "src": "assets/111cc61e1dd32ba6e2227cf4.png",
+              "w": 3124,
+              "h": 1652,
+              "name": "Store - Add Product - Choose Product Type Popup"
+            },
+            {
+              "src": "assets/cd47ba35bfba0c37542f9950.png",
+              "w": 764,
+              "h": 1550,
+              "name": "Store - Add Product - Choose Product Type Popup - Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Add product & preview",
+          "screens": [
+            {
+              "src": "assets/441ce0b7597a2a0e8d1525ae.png",
+              "w": 3200,
+              "h": 3194,
+              "name": "Store - Add Product - Preview"
+            },
+            {
+              "src": "assets/b865b2d83519b8925119c624.png",
+              "w": 780,
+              "h": 2938,
+              "name": "Store - Add Product - Preview -  Mobile"
+            }
+          ]
+        },
+        {
+          "name": "Checkout & store management",
+          "screens": [
+            {
+              "src": "assets/60ab79d6429e4df32248a1c0.png",
+              "w": 3200,
+              "h": 6832,
+              "name": "Store - Add Product - Checkout"
+            },
+            {
+              "src": "assets/ff630c7c055282853a2a6894.png",
+              "w": 780,
+              "h": 6632,
+              "name": "Store - Add Product - Checkout - Mobile"
+            }
+          ]
+        },
+        {
+          "name": "My store",
+          "screens": [
+            {
+              "src": "assets/eed8319ad21af487da1d1b43.png",
+              "w": 3200,
+              "h": 3432,
+              "name": "Store - Add Product - My Store"
+            },
+            {
+              "src": "assets/20c7edeff3a09aed7e659e91.png",
+              "w": 780,
+              "h": 4306,
+              "name": "Store - Add Product - My Store - Mobile"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "Additional marketplace views",
+          "items": [
+            {
+              "src": "assets/1359f51801815456e6c1d172.png",
+              "w": 3200,
+              "h": 2312,
+              "name": "Store - Store List"
+            },
+            {
+              "src": "assets/05bb4bf6ddc860ee6b08b422.png",
+              "w": 3200,
+              "h": 4260,
+              "name": "Add New Product"
+            },
+            {
+              "src": "assets/c6e8ccb25e09445a7f50c84b.png",
+              "w": 780,
+              "h": 3006,
+              "name": "Add New Product - Mobile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Website creation process",
+      "kind": "New feature / workflow design",
+      "desc": "Designed the website management and creation experience, including empty and populated states, template selection, domain controls and contextual actions. The designs establish the sequence of decisions required to create and manage a website.",
+      "pairs": [],
+      "groups": [
+        {
+          "title": "Website management screens",
+          "items": [
+            {
+              "src": "assets/fe713dc312d0b94a525e78b1.png",
+              "w": 2880,
+              "h": 1768,
+              "name": "Websites Empty"
+            },
+            {
+              "src": "assets/5a7ae7615d281fd3ae4bef3c.png",
+              "w": 2880,
+              "h": 1768,
+              "name": "Websites Full"
+            },
+            {
+              "src": "assets/ae2ad748f267d10ac09997dc.png",
+              "w": 2908,
+              "h": 1768,
+              "name": "Websites Full-1"
+            }
+          ]
+        },
+        {
+          "title": "Creation and configuration dialogs",
+          "items": [
+            {
+              "src": "assets/10821b9da7d4e2ecf9effa91.png",
+              "w": 1400,
+              "h": 856,
+              "name": "Creation dialog"
+            },
+            {
+              "src": "assets/596898ab77469fd1e83dcdb0.png",
+              "w": 1400,
+              "h": 1024,
+              "name": "Configuration dialog"
+            },
+            {
+              "src": "assets/62bbe65b857fdbeeb7ca7e60.png",
+              "w": 1760,
+              "h": 1280,
+              "name": "Choose a template"
+            },
+            {
+              "src": "assets/2d7148785604fe789189313e.png",
+              "w": 1396,
+              "h": 572,
+              "name": "Selection dropdown"
+            },
+            {
+              "src": "assets/f8432a00eff796ed637fccea.png",
+              "w": 1324,
+              "h": 332,
+              "name": "Domain selection"
+            },
+            {
+              "src": "assets/bdaaabdc3d1a99bb586bd9ba.png",
+              "w": 1400,
+              "h": 520,
+              "name": "Confirmation dialog"
+            },
+            {
+              "src": "assets/32963bc38793dee54159e49f.png",
+              "w": 1000,
+              "h": 564,
+              "name": "Action dialog"
+            },
+            {
+              "src": "assets/56a44b531e64d490b5eee8e1.png",
+              "w": 1000,
+              "h": 524,
+              "name": "Action dialog variant"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contribution": [
+    [
+      "Product module redesign",
+      "Redesigned the calendar and booking workspace and the helpdesk inbox, organizing booking discovery, ticket ownership, filtering, conversation management and feedback states around the tasks users need to complete."
+    ],
+    [
+      "New product design & e-commerce UX",
+      "Designed the Marketplace feature from the ground up: storefront management, product-type selection, product creation, preview, checkout configuration and store appearance. Defined the desktop and mobile user journeys to enable customers to create and sell offerings through the platform."
+    ],
+    [
+      "End-to-end user flows",
+      "Designed the website creation and management journey, from empty states and template selection to configuration and contextual actions, as well as booking rescheduling and host reassignment flows."
+    ],
+    [
+      "Responsive design & prototyping",
+      "Designed paired desktop and mobile interfaces for booking management and Marketplace. Adapted dense tables and configuration flows into compact lists, touch-friendly controls and sequential mobile layouts."
+    ],
+    [
+      "Reusable component architecture",
+      "Designed recurring controls, forms, selection patterns, navigation, data modules and interaction states to support consistent interfaces across product areas."
+    ],
+    [
+      "Product expansion & customer value",
+      "Marketplace extends the platform’s commercial capabilities by enabling customers to configure products and storefronts. Together with the redesigned operational modules, these features are intended to support customer acquisition and retention. Selected designs were implemented; others progressed to development."
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "editorial-two",
+  "cat": "design",
+  "title": "Case study — structured client success story",
+  "sub": "Evidence-driven design · KPI presentation · B2B sales enablement",
+  "role": "Web & UI/UX Designer · Case study page design",
+  "body": "Designed an outcome-led B2B customer success landing page that helps prospective buyers evaluate service capabilities through structured client evidence, performance indicators and a clear account of the solution.",
+  "points": [
+    "Structured the page around executive summary, challenges, approach, solutions and results, with section navigation for direct access.",
+    "Designed numbered approach steps and modular solution cards to make complex service delivery easier to understand.",
+    "Designed an outcome-led hero and a dedicated KPI and results panel to prioritize documented customer evidence. The metrics describe the featured customer story, not the performance of my design.",
+    "Placed consultation CTAs and related case studies at relevant decision points to support further research and enquiry.",
+    "Defined repeatable evidence and narrative modules that can accommodate different customer stories while maintaining consistent presentation."
+  ],
+  "assets": [
+    {
+      "name": "Published case study — full content",
+      "src": "assets/61c3379ad577c37240bb6097.webp"
+    }
+  ],
+  "palette": [],
+  "note": "Published page excerpt; agency name replaced for confidentiality.",
+  "flow": [],
+  "cover": "assets/aebc3c51f34d60dbe5396b10.webp"
+}
